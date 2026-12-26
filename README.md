@@ -19,20 +19,37 @@ I built these templates primarily for my own workflow and shared them as a start
 
 ## How to use
 
-1. **Choose a template** from the table below.
-2. **Copy it** to the root of your project as `AGENTS.md`.
-3. **Adapt it** to your project and the tasks you want the agent to handle.
-
 | Language | Template |
 | :--- | :--- |
 | English | [AGENTS_en.md](AGENTS_en.md) |
 | Russian | [AGENTS_ru.md](AGENTS_ru.md) |
 
-For example, from a checkout of this repository, copy the English template to your project.
+> [!TIP]
+> **Copy and paste the prompt for your preferred language into your coding agent** with your project open.
 
-```sh
-cp AGENTS_en.md /path/to/your/project/AGENTS.md
+### English prompt
+
+```text
+Create or update AGENTS.md in the root of this project using the English template.
+
+Read the matching template from these links:
+- English: https://github.com/leo-proger/my-agents-md/blob/main/AGENTS_en.md
+- Russian: https://github.com/leo-proger/my-agents-md/blob/main/AGENTS_ru.md
+
+Inspect the project's documentation, directory structure, and configuration to identify its purpose, tech stack, architecture, and everyday commands. Use the template as an outline. Replace its examples with details you can verify in this repository, and omit sections that don't apply. Preserve existing project-specific instructions if AGENTS.md already exists and avoid inventing rules or commands.
+
+Write the result to AGENTS.md in the project root and briefly summarize what you added or updated.
 ```
 
-> [!IMPORTANT]
-> Replace example commands, paths, and rules with your own, and remove sections that don’t apply.
+### Промпт на русском
+
+```text
+Создай или обнови файл AGENTS.md в корне текущего проекта на основе русского шаблона.
+
+Открой и прочитай шаблон:
+https://github.com/leo-proger/my-agents-md/blob/main/AGENTS_ru.md
+
+Изучи документацию, структуру и конфигурацию проекта. Определи его назначение, стек технологий, архитектуру и основные команды для работы с ним. Возьми структуру из шаблона, замени примеры подтверждёнными сведениями из репозитория и убери неприменимые разделы. Если AGENTS.md уже есть, сохрани действующие инструкции проекта. Не выдумывай правила и команды.
+
+Запиши результат в AGENTS.md в корне проекта и кратко сообщи, что добавил или обновил.
+```
